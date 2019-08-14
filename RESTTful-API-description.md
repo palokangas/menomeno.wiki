@@ -93,6 +93,10 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: *Write here your description*
 
+Menomeno API provides the opportunity to view and manage event information. In addition to changing qualitative information, events contain structured information about the Venue, Time and Location (city or munincipality), and events can be accessed based on these different criteria. This information is available for all API users and primarily intended for creation of custom views to event data.
+
+New events can only be added, updated and deleted by registered users with credentials acquired outside of this API. Updating and deletion is further restricted to registered users who have added the events to be modified. This functionality serves the event organizers who want to optimize their event management processes.
+
 ## Main concepts and relations
 ---
 <details>
