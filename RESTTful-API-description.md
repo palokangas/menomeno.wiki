@@ -147,7 +147,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 The key concept is Event. The Event is linked to a Venue where the event takes place. Venues are located in Cities. Event also has time and date information, of which the most important is Start Time of the Event. Event also includes a Category. Events are submitted by Organizers, who also have the ability to edit and delete their own Event information.
 
-![](http://github.com/palokangas/menomeno/images/pwp-concepts.png)
+![](https://github.com/palokangas/menomeno/blob/master/images/pwp-concepts.png)
 
 ## API uses
 ---
