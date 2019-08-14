@@ -188,6 +188,13 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 :pencil2: *Write here your text*
 
+1) Mobile client: a mobile client would be a way for the general public to browse and filter events of interest utilizing the API. A client would provide the ability to filter results based on City, Venue, Start Time and/or Category, or combination of them.
+
+2) Event organizer webservice. Event organizers can utilize the API to create event calendar on their own webpages, pulling just information of their own Venue. This will provide the benefit of a) customized UI/UX and brand image with event data and b) saving time by only submitting the data once.
+
+3) Menomeno webpage: The actual Menomeno webpage can be separated from the underlying database and information storage by creating the API in between.
+
+4) Organizer client: a separate client or web service could be provided for the even organizers for adding, editing and deleting the events.
 
 
 ## Related work
