@@ -108,12 +108,51 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *The table can have the following structure*
 
+**Event**
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|int||primary key|unique,not null|| 
+|name|string|max. 50|name of the event|not null|| 
+|description|string|max 250|Description of the event|optional|| 
+|startTime|datetime||Start datetime of the event|not null||
+|venue|int|||not null|Venue:id|
+|organizer|int|||not null|Organizer:id|
+|category|int|||not null|Category:id|
+
+**Venue**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int||primary key|unique,not null|| 
+|name|string|max. 50|name of the venue|not null|| 
+|url|string|max. 50|Web address of the Venue|optional|| 
+|city|int|||not null|City:id|
+
+**Organizer**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int||primary key|unique,not null|| 
+|name|string|max. 64|Full name of the organizer|optional|| 
+|email|string|max. 50|email address of the organizer|not null|| 
+|password|string|max. 50|Organizer password|encrypted, not null||
+
+**City**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int||primary key|unique,not null|| 
+|name|string|max. 50|City of the Venue|not null|| 
+
+**Category**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int||primary key|unique,not null|| 
+|name|string|max. 50|Category of the event|not null|| 
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
