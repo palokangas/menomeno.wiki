@@ -117,9 +117,9 @@ You can get a maximum of 3 points after completing this section.
 |name|string|max. 50|name of the event|not null|| 
 |description|string|max 250|Description of the event|optional|| 
 |startTime|datetime||Start datetime of the event|not null||
-|venue|int|||not null|Venue:id|
-|organizer|int|||not null|Organizer:id|
-|category|int|||not null|Category:id|
+|venue_id|int|||not null|Venue:id|
+|organizer_id|int|||not null|Organizer:id|
+|category_id|int|||not null|Category:id|
 
 **Venue**
 
@@ -128,7 +128,7 @@ You can get a maximum of 3 points after completing this section.
 |id|int||primary key|unique,not null|| 
 |name|string|max. 50|name of the venue|not null|| 
 |url|string|max. 50|Web address of the Venue|optional|| 
-|city|int|||not null|City:id|
+|city_id|int|||not null|City:id|
 
 **Organizer**
 
@@ -153,6 +153,7 @@ You can get a maximum of 3 points after completing this section.
 |id|int||primary key|unique,not null|| 
 |name|string|max. 50|Category of the event|not null|| 
 
+![](https://github.com/palokangas/menomeno/blob/master/images/pwp-db.png)
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
