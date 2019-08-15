@@ -238,13 +238,17 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
+[Songkick API](https://www.songkick.com/developer) provides a similar service for to popular music events. The api type is pure REST and servers JSON, however the functionality is restricted to viewing information and thus only GET requests. Updating, adding and deleting of events, artists or venues are not allowed though the api. The singular resources exposed are Event, Artist, Venue, Performance, Location and City. There is also search capablity and capability to viewing upcoming gigs, that return collection of Events. The JSON responses include hypermedia, but in a limited way. For example, Event links to its Venue and Venue links to its City but there is no way of getting to collection of Venues in a City through the City representation (which would be useful).
 
+An example client could be [Smo Tour](https://smotour.com/) travelling show that post their upcoming concerts on the webpage pulled from Songkick.
+
+Another, and in principle more interesting, Event api I found was [Eventful API](http://api.eventful.com/) which advertises its endpoint as REST but closer to CRUD in design, with methods embedded in URIs such as /event/new instead of /event with instruction to use POST to add event. But basically the endpoints expose resources, the service is stateless, there is uniformity to the endpoint naming and responses include hypermedia, so there are RESTful features included. Obvious use for this calendar is also embedding it into webpages such as [Tricities guide](http://www.tricitiesguide.com/pages/eventful.html)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Research and Study| Teemu Palokangas| 16h| 
+|Reporting| Teemu Palokangas | 4h| 
 |||| 
 |||| 
 |||| 
