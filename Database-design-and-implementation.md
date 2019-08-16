@@ -136,7 +136,7 @@ You can get a maximum of 3 points after completing this section.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int||primary key|unique,not null|| 
 |name|string|max. 64|Full name of the organizer|optional|| 
-|email|string|max. 100|email address of the organizer|not null|| 
+|email|string|max. 100|email address of the organizer|unique, not null|| 
 |password|string|max. 50|Organizer password|encrypted, not null||
 
 **City**
@@ -144,14 +144,14 @@ You can get a maximum of 3 points after completing this section.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int||primary key|unique,not null|| 
-|name|string|max. 50|City of the Venue|not null|| 
+|name|string|max. 50|City of the Venue|unique, not null|| 
 
 **Category**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int||primary key|unique,not null|| 
-|name|string|max. 50|Category of the event|not null|| 
+|name|string|max. 50|Category of the event|unique, not null|| 
 
 ![](https://github.com/palokangas/menomeno/blob/master/images/pwp-db.png)
 
