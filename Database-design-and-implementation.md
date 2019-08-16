@@ -136,7 +136,7 @@ You can get a maximum of 3 points after completing this section.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int||primary key|unique,not null|| 
 |name|string|max. 64|Full name of the organizer|optional|| 
-|email|string|max. 50|email address of the organizer|not null|| 
+|email|string|max. 100|email address of the organizer|not null|| 
 |password|string|max. 50|Organizer password|encrypted, not null||
 
 **City**
