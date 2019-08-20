@@ -131,6 +131,10 @@ You can get a maximum of 2.5 points after completing this section.
 |Events                | /api/events/         |     All Events                 |
 |Event                 | /api/events/{event}           |      Representation of Event                |
 
+State diagram of Menomeno API:
+
+![](https://github.com/palokangas/menomeno/blob/master/images/menomeno-statediagram.png)
+
 
 
 
