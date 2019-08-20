@@ -172,17 +172,17 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------ |:------|:-----|:-------|:------|:--------|
 |Cities                |GET a list of city names| || add City ||  
-|City                  |GET city name and id | edit City name |||||
-|CityEvents            |GET a list of Events in City |||add Event with City information set|||
-|CityVenues            |GET a list of Venues in City |||add Venue to City |||
-|Venue                 |GET Venue name (and url) | edit Venue name or url |||||
-|VenueEvents           |GET Events of Venue ||| add Event with Venue information set|||
-|CityCategories        |GET a list of Categories of Events in City ||||||
-|CityCategoryEvents    |GET a list of Events in Category in City |||add Event with City and Category information set|||
-|Organizer             |GET Organizer name |edit Organizer name, email or password |||||
-|OrganizerEvents       |GET a list of Events by Organizer |||add Event with Organizer information set|||
-|Events                |GET a list of All Events |||add Event to Events|||
-|Event                 |GET all public information of Event |edit event attributes||||delete event|
+|City                  |GET city name and id | edit City name ||||
+|CityEvents            |GET a list of Events in City |||add Event with City information set||
+|CityVenues            |GET a list of Venues in City |||add Venue to City ||
+|Venue                 |GET Venue name (and url) | edit Venue name or url ||||
+|VenueEvents           |GET Events of Venue ||| add Event with Venue information set||
+|CityCategories        |GET a list of Categories of Events in City |||||
+|CityCategoryEvents    |GET a list of Events in Category in City |||add Event with City and Category information set||
+|Organizer             |GET Organizer name |edit Organizer name, email or password ||||
+|OrganizerEvents       |GET a list of Events by Organizer |||add Event with Organizer information set||
+|Events                |GET a list of All Events |||add Event to Events||
+|Event                 |GET all public information of Event |edit event attributes|||delete event|
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
