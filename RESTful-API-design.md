@@ -115,13 +115,22 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
+
 |  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|:---                  |:---                             |:---                          |
+|Cities                | /api/cities/                    |    Collection of cities                      |
+|City                  | /api/cities/{city}      |   Representation of City         | 
+|CityEvents            | /api/cities/{city}/events/        |     Events in City                 |
+|CityVenues            | /api/cities/{city}/venues/        |     Venues in City                 |
+|Venue                 | /api/cities/{city}/venues/{venue}/      |   Representation of Venue                   |
+|VenueEvents           | /api/cities/{city}/venues/{venue}/events/      |    Events in Venue                  |
+|CityCategories        | /api/cities/{city}/categories/       |     Categories in City                 |
+|CityCategoryEvents    | /api/cities/{city}/categories/{category}/events  |   Events of Category in City      |
+|Organizer             | /api/organizers/{organizer}/        |   Representation of Organizer    |
+|OrganizerEvents       | /api/organizers/{organizer}/events/       |  Events by Organizer |
+|Events                | /api/events/         |     All Events                 |
+|Event                 | /api/events/{event}           |      Representation of Event                |
 
-
-:pencil2: *Draw here your state machine diagram*
 
 
 
@@ -159,15 +168,21 @@ You can get a maximum of 1 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|:------ |:------|:-----|:-------|:------|:--------|
+|Cities                |GET a list of city names| || add City ||  
+|City                  |GET city name and id | edit City name |||||
+|CityEvents            |GET a list of Events in City |||add Event with City information set|||
+|CityVenues            |GET a list of Venues in City |||add Venue to City |||
+|Venue                 |GET Venue name (and url) | edit Venue name or url |||||
+|VenueEvents           |GET Events of Venue ||| add Event with Venue information set|||
+|CityCategories        |GET a list of Categories of Events in City ||||||
+|CityCategoryEvents    |GET a list of Events in Category in City |||add Event with City and Category information set|||
+|Organizer             |GET Organizer name |edit Organizer name, email or password |||||
+|OrganizerEvents       |GET a list of Events by Organizer |||add Event with Organizer information set|||
+|Events                |GET a list of All Events |||add Event to Events|||
+|Event                 |GET all public information of Event |edit event attributes||||delete event|
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
