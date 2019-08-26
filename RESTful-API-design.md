@@ -322,5 +322,5 @@ I used Collection+JSON standard just because it was in the course book and I did
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Whole cection| Teemu | 32-40h | 
+|Whole section| Teemu | 32-40h | 
 
