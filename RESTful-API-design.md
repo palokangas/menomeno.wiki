@@ -304,17 +304,23 @@ You can get a maximum of 8 points in this section:
 </details>
 
 ---
+NOTE: I have tried to keep the system really simple so that it would not become too much work at this stage. Therefore, there are "silly" features in it, such as different objects having only one name, instead of "full name" and "unique-name". In general, the models should have more attributes but I've tried to make this work just as a prototype.
 
+The API features:
 
+ - Addressability: Each representation has a unique URI. There are alternate ways of accessing Event collections. For example, Event collection based on Venue is /city/{city}/venues/{venue}/events and event collection based on category is /city/{city}/categories/{category}/events. In total, there are five different event collections exposed through the API.
+ - Uniform Interface: The API has a uniform interface. GET is used to get information, PUT to update it, POST to create new information and DELETE to remove resources. These methods are applied to addressable endpoints.
+ - Connectedness: Every representation in the API is connected to others by relations. For a production API, it might be useful to add an API entry point, and perhaps "jumps" within the API. Also, perhaps Organizer collection should be added, even just to provide client the message that Organizer collection is not accessable through the API.
+  - Statelessness: There is no state saving, and state saving is not required to use the api.
 
-:pencil2: *Write here your text*
+The API organization has certain hierarchies that I think are justified. For example, Categories and Venues can only be accessed within Cities. There would have been the option to make the API simpler in terms of hierarchy and provide filtering abilities by using HTTP parameters but I much prefer neat URLs.
+
+I used Collection+JSON standard just because it was in the course book and I did not know its limitations beforehand. I might have picked another format if I had been wiser. I think Collection+JSON is bit too simple for hypermedia APIs. For example, providing links "up" from Collection requires adding a "self" item which works but seems a bit of a hack.
 
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Whole cection| Teemu | 32-40h | 
+
