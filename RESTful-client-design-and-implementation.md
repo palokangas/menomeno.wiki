@@ -169,6 +169,10 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
+<img src="https://raw.githubusercontent.com/palokangas/menomeno/master/images/gui-screens.jpg" />
+
+This diagram is both the UI and the screen workflow. There was very little effort put into UI design. 99% of work was about making the API access and layout rendering work.
+
 ### Screen workflow
 
 ---
@@ -205,6 +209,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
+
+Previous diagram includes also the workflow. Coherent navigation is coherent, but that is not necessarily the case here.
 
 ## Client implementation
 
