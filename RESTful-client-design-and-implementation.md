@@ -291,8 +291,8 @@ Previous diagram includes also the workflow. Coherent navigation is coherent, bu
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Client implementation| Teemu | ~16h | 
+|Documentation and reporting| Teemu | ~8h | 
 |||| 
 |||| 
 |||| 
