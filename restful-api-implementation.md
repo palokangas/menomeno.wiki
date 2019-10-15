@@ -207,7 +207,7 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|API implementation| Teemu| ~40h | 
 |||| 
 |||| 
 |||| 
