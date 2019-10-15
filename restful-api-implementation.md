@@ -71,12 +71,19 @@ A list of all implemented resources. Consider that not all resources that you ha
 </details>
 
 ---
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------ |:------|:-----|:-------|:------|:--------|
+|Cities                |GET a list of city names| || add City ||  
+|City                  |GET city name and id | edit City name ||||
+|CityVenues            |GET a list of Venues in City |||add Venue to City ||
+|Venue                 |GET Venue name (and url) | edit Venue name or url ||||
+|VenueEvents           |GET Events of Venue |||||
+|Organizer             |GET Organizer name |edit Organizer name, email or password ||||
+|OrganizerEvents       |GET a list of Events by Organizer |||add Event with Organizer information set||
+|Events                |GET a list of All Events |||add Event to Events||
+|Event                 |GET all public information of Event |edit event attributes|||delete event|
 
-
-
-:pencil2: *Write here your text*
-
-
+NOTE: Two main things were left out: Categories and CityEvents. 
 
 ## Resources implementation
 <details>
