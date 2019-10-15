@@ -117,7 +117,6 @@ You can get a maximum of 2.0 points in this section:
 </details>
 
 ---
-
 <img src="https://github.com/palokangas/menomeno/blob/master/images/usecase.png" />
 
 User:
