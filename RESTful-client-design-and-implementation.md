@@ -73,6 +73,12 @@ You can get a maximum of 1.0 points in this section:
 </ul>
 </bloquote>
 
+The client provides very basic browsing, adding and editing of information. Quite frankly, it is a proof of concept to provide client-side access to API information and usability is poor.
+
+In principle, such web client with different user tokens and their given access would be the way to make a "real" client.
+
+Also, in this phase, some of the limitations of collection+json made client programming a bit more hacky than intended. Adapting collection+json standard to provide "self" directed urls with "rel"-information for post, put and delete access would make things easier but I did not have time to fix my data model at this stage. 
+
 </details>
 
 ---
@@ -118,7 +124,7 @@ User:
 - Browse Cities, Venues and VenueEvents to provide information
 
 Event organizer:
-- Post Events, edit Events
+- Post Events, edit Events, delete events
 - Edit Organizer information
 
 Admin:
