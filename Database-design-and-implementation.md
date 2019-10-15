@@ -288,8 +288,8 @@ In this section you can get a maximum of 3.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Diagramming planning | Teemu | ~16h| 
+|Implementation| Teemu | ~24h | 
 |||| 
 |||| 
 |||| 
