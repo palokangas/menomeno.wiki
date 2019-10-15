@@ -118,7 +118,7 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
-<img src="https://raw.githubusercontent.com/palokangas/menomeno/master/images/usecase.png" />
+<img src="https://github.com/palokangas/menomeno/blob/master/images/usecase.png" />
 
 User:
 - Browse Cities, Venues and VenueEvents to provide information
@@ -169,7 +169,7 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
-<img src="https://raw.githubusercontent.com/palokangas/menomeno/master/images/gui-screens.jpg" />
+<img src="https://github.com/palokangas/menomeno/blob/master/images/gui-screens.jpg" />
 
 This diagram is both the UI and the screen workflow. There was very little effort put into UI design. 99% of work was about making the API access and layout rendering work.
 
