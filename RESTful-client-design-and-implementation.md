@@ -112,10 +112,18 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
+<img src="https://raw.githubusercontent.com/palokangas/menomeno/master/images/usecase.png" />
 
+User:
+- Browse Cities, Venues and VenueEvents to provide information
 
-:pencil2: *Write here your text*
+Event organizer:
+- Post Events, edit Events
+- Edit Organizer information
 
+Admin:
+- Post Cities, edit Cities
+- Post Venues, edit Venues
 
 
 ## Client design
